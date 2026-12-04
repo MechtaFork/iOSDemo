@@ -36,7 +36,7 @@ The interface is in Russian.
   melodies), Weather, Clock (world clock, alarms, stopwatch), Calculator, Notes, Calendar,
   Settings, Files (kept in the browser, IndexedDB), plus a Games folder.
 - **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
-  open full screen: Cube World, Blockcity, Operation: Perimeter, Horizon Drift, Dino Run, Jump Jump,
+  open full screen: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   phone loads `../../<repository>/` of the same site (for example
   [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to

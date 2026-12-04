@@ -3,14 +3,13 @@
 // окно открывает '../' + dir + '/index.html', то есть на GitHub Pages
 // (alexalesha.github.io/<репозиторий>/<оболочка>/) - соседний репозиторий этого же сайта,
 // например https://alexalesha.github.io/AlexMine/. У себя положите клоны игр рядом с папкой
-// этого репозитория: AlexMine, BlockCity, OperationPerimeter, HorizonDrift, DinoRun, JumpJump,
+// этого репозитория: AlexMine, BlockCity, OperationPerimeter, DinoRun, JumpJump,
 // HotJungle, SpaceGun, FallingBlocks, SudokuGame.
 // Цвета и знак - для своего значка в духе системы.
 window.OS_GAMES = [
   { id: 'cubes', dir: '../AlexMine', title: 'Кубический мир', colors: ['#7ccf5a', '#3e8a2f'], glyph: 'cube' },
   { id: 'blox', dir: '../BlockCity', title: 'Блоксити', colors: ['#5aa9ff', '#2a5bd7'], glyph: 'figure' },
   { id: 'perimeter', dir: '../OperationPerimeter', title: 'Операция: Периметр', colors: ['#8a9199', '#3b4148'], glyph: 'sight' },
-  { id: 'drift', dir: '../HorizonDrift', title: 'Horizon Drift', colors: ['#ff8a4c', '#d6336c'], glyph: 'car' },
   { id: 'dino', dir: '../DinoRun', title: 'Дино-бег', colors: ['#d9d9d9', '#8f8f8f'], glyph: 'dino' },
   { id: 'jumper', dir: '../JumpJump', title: 'Прыг-скок', colors: ['#ff6b5a', '#c0392b'], glyph: 'star' },
   { id: 'jungle', dir: '../HotJungle', title: 'Огненные джунгли', colors: ['#6fcf7f', '#1e7a3c'], glyph: 'leaf' },
