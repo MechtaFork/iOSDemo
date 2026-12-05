@@ -1,8 +1,8 @@
 // Игры для оболочек этого репозитория (отдельная публикация на GitHub).
 // В сборнике GameRoom игры лежат в соседних папках. Здесь каждая игра - свой репозиторий:
 // окно открывает '../' + dir + '/index.html', то есть на GitHub Pages
-// (alexalesha.github.io/<репозиторий>/<оболочка>/) - соседний репозиторий этого же сайта,
-// например https://alexalesha.github.io/AlexMine/. У себя положите клоны игр рядом с папкой
+// (mechtafork.github.io/<репозиторий>/<оболочка>/) - соседний репозиторий этого же сайта,
+// например https://mechtafork.github.io/AlexMine/. У себя положите клоны игр рядом с папкой
 // этого репозитория: AlexMine, BlockCity, OperationPerimeter, DinoRun, JumpJump,
 // HotJungle, SpaceGun, FallingBlocks, SudokuGame.
 // Цвета и знак - для своего значка в духе системы.

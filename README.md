@@ -4,9 +4,9 @@
 
 **A phone in the style of iOS 26 that runs entirely in the browser: lock screen, home screen, Control Center, Notification Center, an app switcher and fourteen working apps, all under a liquid glass look. No server, no internet, no images or fonts from the original system: icons and wallpapers are drawn by code in this repository.**
 
-[**▶ Open online →**](https://alexalesha.github.io/iOSDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
+[**▶ Open online →**](https://mechtafork.github.io/iOSDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/iOSDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/iOSDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -27,7 +27,7 @@ The interface is in Russian.
 ## What it does
 
 - **Glass:** the refracting glass of the dock, widgets, folders and Control Center uses the
-  technique of [LiquidGlass](https://github.com/ALEXalesha/LiquidGlass); six wallpapers are
+  technique of [LiquidGlass](https://github.com/MechtaFork/LiquidGlass); six wallpapers are
   painted on a canvas; light and dark themes.
 - **Gestures follow the pointer:** swipe up from the bottom bar to go home (or click the bar, or
   press Esc), swipe up and hold for the app switcher (cards scroll sideways), pull down from the
@@ -35,11 +35,11 @@ The interface is in Russian.
 - **Apps:** Phone, Messages, Mail, Browser (built-in pages), Camera, Photos, Music (synthesised
   melodies), Weather, Clock (world clock, alarms, stopwatch), Calculator, Notes, Calendar,
   Settings, Files (kept in the browser, IndexedDB), plus a Games folder.
-- **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
+- **Games:** the ten games of the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection
   open full screen: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   phone loads `../../<repository>/` of the same site (for example
-  [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to
+  [AlexMine](https://mechtafork.github.io/AlexMine/)). Locally, clone the game repositories next to
   this one. A game is paused when you go home (the protocol is in
   `_os-shared/README.md`).
 - Settings, wallpaper, notes, alarms, events, chats and photos are saved.

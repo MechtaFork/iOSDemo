@@ -4,9 +4,9 @@
 
 **Телефон в стиле iOS 26, который целиком работает в браузере: экран блокировки, домашний экран, пункт управления, центр уведомлений, переключатель программ и четырнадцать работающих программ, всё под жидким стеклом. Без сервера, без интернета, без картинок и шрифтов из настоящей системы: значки и обои нарисованы кодом этого репозитория.**
 
-[**▶ Открыть онлайн →**](https://alexalesha.github.io/iOSDemo/) &nbsp;·&nbsp; [English version of this file](README.md)
+[**▶ Открыть онлайн →**](https://mechtafork.github.io/iOSDemo/) &nbsp;·&nbsp; [English version of this file](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/iOSDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/iOSDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
@@ -25,7 +25,7 @@
 ## Что умеет
 
 - **Стекло:** преломляющее стекло дока, виджетов, папок и пункта управления сделано по технике
-  [LiquidGlass](https://github.com/ALEXalesha/LiquidGlass); шесть обоев рисуются на холсте;
+  [LiquidGlass](https://github.com/MechtaFork/LiquidGlass); шесть обоев рисуются на холсте;
   светлая и тёмная темы.
 - **Жесты идут за указателем:** смахнуть вверх с полоски внизу - домой (или щелчок по полоске, или
   Esc), смахнуть вверх и задержать - переключатель программ (карточки листаются вбок), потянуть
@@ -33,11 +33,11 @@
 - **Программы:** Телефон, Сообщения, Почта, Браузер (встроенные страницы), Камера, Фото, Музыка
   (синтезированные мелодии), Погода, Часы (мировые часы, будильники, секундомер), Калькулятор,
   Заметки, Календарь, Настройки, Файлы (хранятся в браузере, IndexedDB) и папка «Игры».
-- **Игры:** десять игр сборника [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) открываются
+- **Игры:** десять игр сборника [Hub](https://github.com/MechtaFork/MechtaFork.github.io) открываются
   на весь экран: «Кубический мир», «Блоксити», «Операция: Периметр», «Дино-бег», «Прыг-скок»,
   «Огненные джунгли», «Космический стрелок», «Блоки» и «Судоку». Каждая - свой репозиторий: на
   GitHub Pages телефон загружает `../../<репозиторий>/` того же сайта (например,
-  [AlexMine](https://alexalesha.github.io/AlexMine/)). У себя положите клоны игр рядом с этим
+  [AlexMine](https://mechtafork.github.io/AlexMine/)). У себя положите клоны игр рядом с этим
   репозиторием. Игра встаёт на паузу, когда уходишь «Домой» (протокол - в
   `_os-shared/README.md`).
 - Сохраняются настройки, обои, заметки, будильники, события, переписка и снимки.
